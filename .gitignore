@@ -1,0 +1,4 @@
+checklist.db
+*.db
+.vscode/
+__pycache__/
