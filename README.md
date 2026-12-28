@@ -32,7 +32,7 @@ Most habit trackers want an account, a subscription, and your data in someone el
 
 ## 📸 Preview
 
-[Daily Checklist GUI](screenshots/preview.png)
+![Daily Checklist GUI](screenshots/Preview.png)
 
 | Feature | What you get |
 |---|---|
@@ -74,6 +74,12 @@ Everything runs locally on your machine. The background notifier polls every 30 
 ---
 
 ## 🚀 Quick Start
+
+### 🖱️ Easiest way (no terminal)
+> Requires Python 3.10+ installed first from [python.org](https://www.python.org/downloads/) (tick **“Add python.exe to PATH”**).
+
+1. Double-click **`Start.bat`** to launch the app.
+2. Double-click **`Setup_Reminders.bat`** once to enable automatic background reminders at Windows login.
 
 ### 1. Clone & install
 
@@ -159,15 +165,19 @@ When running `py checklist_cli.py`:
 
 ```text
 Daily_Checklist/
-├── db.py               # Shared SQLite layer (tasks, results, streaks, settings)
-├── checklist_gui.py    # Modern Tkinter desktop GUI
-├── checklist_cli.py    # Lightweight terminal interface
-├── notifier.py         # Scheduler + Windows toast notifications + catch-up logic
-├── start_notifier.vbs  # Silent background launcher for Windows login
-├── requirements.txt    # Third-party dependencies (winotify)
+├── db.py                  # Shared SQLite layer (tasks, results, streaks, settings)
+├── checklist_gui.py       # Modern Tkinter desktop GUI
+├── checklist_cli.py       # Lightweight terminal interface
+├── notifier.py            # Scheduler + Windows toast notifications + catch-up logic
+├── start_notifier.vbs     # Silent background launcher for Windows login
+├── Start.bat              # One-click app launcher (auto-installs requirements)
+├── Setup_Reminders.bat    # One-click background reminder setup
+├── screenshots/           # Preview images for README
+│   └── Preview.png
+├── requirements.txt       # Third-party dependencies (winotify)
 ├── README.md
-├── .gitignore          # Keeps your personal checklist.db out of Git
-└── checklist.db        # Your local data (created automatically, never committed)
+├── .gitignore             # Keeps your personal checklist.db out of Git
+└── checklist.db           # Your local data (created automatically, never committed)
 ```
 
 ---
