@@ -32,8 +32,7 @@ Most habit trackers want an account, a subscription, and your data in someone el
 
 ## 📸 Preview
 
-<!-- Drop a screenshot in a `screenshots/` folder and uncomment the line below -->
-<!-- ![Daily Checklist GUI](screenshots/preview.png) -->
+[Daily Checklist GUI](screenshots/preview.png)
 
 | Feature | What you get |
 |---|---|
